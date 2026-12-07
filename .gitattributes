@@ -1,0 +1,3 @@
+# Jangan ubah akhir baris: tanda tangan katalog.json harus cocok byte-per-byte
+katalog.json -text
+katalog.json.sig -text
